@@ -3,664 +3,1026 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Where Likoudis — A Baltimore lifestyle journal</title>
-<meta name="description" content="A weekly letter from Baltimore. Restaurants, neighborhoods, slow travel, and deals worth your time.">
+<title>Where Likoud-is — A weekly letter from Baltimore</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root {
-  --ink: #1a1a1a;
-  --ink-soft: #5c5a55;
-  --ink-faint: #8a8780;
-  --paper: #faf8f3;
-  --paper-warm: #f3efe6;
-  --line: rgba(26,26,26,0.08);
-  --line-strong: rgba(26,26,26,0.14);
-  --accent: #8b3a1f;
-  --serif: 'Fraunces', Georgia, serif;
-  --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: var(--sans);
-  background: var(--paper);
-  color: var(--ink);
-  line-height: 1.55;
-  font-weight: 400;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-a { color: inherit; text-decoration: none; transition: color 0.2s ease; }
-a:hover { color: var(--accent); }
-img { max-width: 100%; display: block; }
+  :root {
+    --paper: #f4ede2;
+    --paper-deep: #ebe1d0;
+    --ink: #1a1612;
+    --ink-soft: #5c5246;
+    --ink-faint: #8a7e6e;
+    --rule: #c8b89c;
+    --accent: #b8472f;
+    --accent-deep: #8a3322;
+    --gold: #a88742;
+  }
 
-.container { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* ====== NAV ====== */
-.nav {
-  border-bottom: 1px solid var(--line);
-  background: var(--paper);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  backdrop-filter: blur(8px);
-  background: rgba(250, 248, 243, 0.92);
-}
-.nav-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 18px 0;
-}
-.logo {
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: 22px;
-  letter-spacing: -0.02em;
-}
-.logo-italic { font-style: italic; color: var(--ink-soft); font-weight: 400; }
-.nav-links { display: flex; gap: 32px; list-style: none; }
-.nav-links a {
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--ink-soft);
-  letter-spacing: 0.01em;
-}
-.nav-links a:hover { color: var(--ink); }
-.nav-cta {
-  font-size: 13px;
-  font-weight: 500;
-  padding: 8px 18px;
-  border: 1px solid var(--ink);
-  border-radius: 100px;
-  background: transparent;
-  color: var(--ink);
-  cursor: pointer;
-  transition: all 0.2s ease;
-  font-family: inherit;
-}
-.nav-cta:hover { background: var(--ink); color: var(--paper); }
+  html { scroll-behavior: smooth; }
 
-/* ====== HERO ====== */
-.hero {
-  padding: 80px 0 100px;
-  border-bottom: 1px solid var(--line);
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 1fr;
-  gap: 60px;
-  align-items: center;
-}
-.hero-eyebrow {
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 500;
-  margin-bottom: 24px;
-}
-.hero-title {
-  font-family: var(--serif);
-  font-size: clamp(40px, 5.5vw, 68px);
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  font-weight: 500;
-  margin-bottom: 24px;
-}
-.hero-title em { font-style: italic; font-weight: 400; }
-.hero-dek {
-  font-size: 18px;
-  color: var(--ink-soft);
-  line-height: 1.6;
-  max-width: 520px;
-  margin-bottom: 32px;
-}
-.hero-byline {
-  font-size: 13px;
-  color: var(--ink-faint);
-  letter-spacing: 0.02em;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.hero-byline-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--ink-faint); }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(168, 135, 66, 0.04) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(184, 71, 47, 0.03) 0%, transparent 50%);
+  }
 
-.hero-image {
-  aspect-ratio: 4 / 5;
-  background: linear-gradient(135deg, #c89a6f 0%, #8b5a3c 50%, #4a2c1a 100%);
-  border-radius: 4px;
-  position: relative;
-  overflow: hidden;
-}
-.hero-image::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 30% 40%, rgba(255,200,140,0.4) 0%, transparent 40%),
-    radial-gradient(circle at 70% 60%, rgba(140,60,30,0.3) 0%, transparent 50%);
-}
-.hero-image-caption {
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  color: rgba(255,255,255,0.85);
-  text-transform: uppercase;
-  z-index: 2;
-}
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0.4 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.25'/></svg>");
+    opacity: 0.6;
+    mix-blend-mode: multiply;
+    z-index: 1;
+  }
 
-/* ====== SECTION HEADER ====== */
-.section { padding: 80px 0; border-bottom: 1px solid var(--line); }
-.section-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 48px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--line);
-}
-.section-title {
-  font-family: var(--serif);
-  font-size: 36px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-}
-.section-title em { font-style: italic; font-weight: 400; color: var(--ink-soft); }
-.section-link {
-  font-size: 13px;
-  color: var(--ink-soft);
-  letter-spacing: 0.02em;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.section-link:hover { color: var(--accent); }
+  .serif { font-family: 'Fraunces', serif; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
 
-/* ====== BALTIMORE GRID ====== */
-.story-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
-}
-.story {
-  cursor: pointer;
-  transition: transform 0.3s ease;
-}
-.story:hover { transform: translateY(-4px); }
-.story-image {
-  aspect-ratio: 4 / 3;
-  border-radius: 4px;
-  margin-bottom: 18px;
-  overflow: hidden;
-  position: relative;
-}
-.story:hover .story-image::after { opacity: 0.15; }
-.story-image::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--ink);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.story-img-1 { background: linear-gradient(160deg, #d4756b 0%, #8b3a2e 100%); }
-.story-img-2 { background: linear-gradient(160deg, #6b9bb8 0%, #2c5470 100%); }
-.story-img-3 { background: linear-gradient(160deg, #b8a878 0%, #6b5a3a 100%); }
-.story-img-4 { background: linear-gradient(160deg, #8a9a6b 0%, #4a5530 100%); }
-.story-img-5 { background: linear-gradient(160deg, #c89a6f 0%, #6b3a1a 100%); }
-.story-img-6 { background: linear-gradient(160deg, #a89bbf 0%, #574870 100%); }
+  .topbar {
+    position: relative;
+    z-index: 10;
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    background: var(--paper);
+  }
+  .topbar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .topbar-inner span { display: flex; align-items: center; gap: 8px; }
+  .topbar-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.85); }
+  }
 
-.story-meta {
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 500;
-  margin-bottom: 10px;
-}
-.story-title {
-  font-family: var(--serif);
-  font-size: 22px;
-  line-height: 1.25;
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  margin-bottom: 8px;
-}
-.story-dek {
-  font-size: 14px;
-  color: var(--ink-soft);
-  line-height: 1.55;
-  margin-bottom: 12px;
-}
-.story-byline {
-  font-size: 12px;
-  color: var(--ink-faint);
-  letter-spacing: 0.02em;
-}
+  header.masthead {
+    position: relative;
+    z-index: 5;
+    padding: 60px 40px 40px;
+    text-align: center;
+    border-bottom: 3px double var(--ink);
+    max-width: 1280px;
+    margin: 0 auto;
+  }
 
-/* ====== TRAVEL — FEATURE LAYOUT ====== */
-.travel-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 40px;
-}
-.travel-feature .story-image { aspect-ratio: 16 / 11; margin-bottom: 24px; }
-.travel-feature .story-title { font-size: 32px; line-height: 1.15; margin-bottom: 14px; }
-.travel-feature .story-dek { font-size: 16px; line-height: 1.65; }
-.travel-side { display: flex; flex-direction: column; gap: 32px; }
-.travel-side .story { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; }
-.travel-side .story-image { aspect-ratio: 1 / 1; margin-bottom: 0; }
-.travel-side .story-title { font-size: 18px; }
-.travel-side .story-dek { font-size: 13px; }
+  .wordmark {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(64px, 11vw, 156px);
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 144;
+    margin-bottom: 18px;
+  }
+  .wordmark .is {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
 
-/* ====== EAT & DRINK ====== */
-.eat-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 40px;
-}
-.eat-grid .story-image { aspect-ratio: 16 / 10; }
+  .tagline {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  .tagline::before, .tagline::after {
+    content: '';
+    width: 60px;
+    height: 1px;
+    background: var(--rule);
+  }
 
-/* ====== DEALS ====== */
-.deals-section { background: var(--paper-warm); }
-.deals-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 36px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--line);
-}
-.deals-title-block { display: flex; flex-direction: column; gap: 8px; }
-.deals-sub {
-  font-size: 13px;
-  color: var(--ink-soft);
-  font-style: italic;
-  font-family: var(--serif);
-}
-.deals-list { display: flex; flex-direction: column; gap: 12px; }
-.deal {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 24px 28px;
-  display: grid;
-  grid-template-columns: auto 1fr auto auto;
-  gap: 24px;
-  align-items: center;
-  transition: all 0.2s ease;
-  cursor: pointer;
-}
-.deal:hover {
-  border-color: var(--line-strong);
-  transform: translateX(2px);
-}
-.deal-num {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 28px;
-  color: var(--accent);
-  font-weight: 400;
-  line-height: 1;
-  min-width: 32px;
-}
-.deal-body { display: flex; flex-direction: column; gap: 4px; }
-.deal-title {
-  font-family: var(--serif);
-  font-size: 18px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-.deal-meta {
-  font-size: 13px;
-  color: var(--ink-soft);
-}
-.deal-tag {
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  font-weight: 500;
-  padding: 5px 12px;
-  border-radius: 100px;
-  white-space: nowrap;
-}
-.tag-flight { background: #e8f0e3; color: #3a5520; }
-.tag-hotel { background: #e3eef0; color: #1f4555; }
-.tag-dining { background: #f0e8d8; color: #6b4a15; }
-.deal-arrow {
-  font-size: 20px;
-  color: var(--ink-faint);
-  transition: transform 0.2s ease, color 0.2s ease;
-}
-.deal:hover .deal-arrow {
-  transform: translateX(4px);
-  color: var(--accent);
-}
+  nav.primary {
+    position: relative;
+    z-index: 5;
+    padding: 22px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  nav.primary ul {
+    list-style: none;
+    display: flex;
+    gap: 48px;
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    font-weight: 400;
+  }
+  nav.primary a {
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+    padding: 4px 0;
+    transition: color 0.3s ease;
+  }
+  nav.primary a:hover { color: var(--accent); }
+  nav.primary a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent);
+    transition: width 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  nav.primary a:hover::after { width: 100%; }
 
-/* ====== NEWSLETTER ====== */
-.newsletter {
-  padding: 100px 0;
-  background: var(--ink);
-  color: var(--paper);
-}
-.newsletter-inner {
-  max-width: 720px;
-  margin: 0 auto;
-  text-align: center;
-  padding: 0 32px;
-}
-.newsletter-eyebrow {
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: rgba(250,248,243,0.5);
-  margin-bottom: 20px;
-}
-.newsletter-title {
-  font-family: var(--serif);
-  font-size: clamp(32px, 4vw, 48px);
-  line-height: 1.15;
-  letter-spacing: -0.025em;
-  font-weight: 500;
-  margin-bottom: 18px;
-}
-.newsletter-title em { font-style: italic; font-weight: 400; color: rgba(250,248,243,0.7); }
-.newsletter-dek {
-  font-size: 17px;
-  color: rgba(250,248,243,0.7);
-  line-height: 1.6;
-  max-width: 480px;
-  margin: 0 auto 40px;
-}
-.newsletter-form {
-  display: flex;
-  gap: 8px;
-  max-width: 460px;
-  margin: 0 auto;
-}
-.newsletter-input {
-  flex: 1;
-  padding: 14px 18px;
-  background: rgba(250,248,243,0.08);
-  border: 1px solid rgba(250,248,243,0.2);
-  border-radius: 100px;
-  color: var(--paper);
-  font-family: inherit;
-  font-size: 14px;
-  outline: none;
-  transition: all 0.2s ease;
-}
-.newsletter-input::placeholder { color: rgba(250,248,243,0.5); }
-.newsletter-input:focus { border-color: rgba(250,248,243,0.4); background: rgba(250,248,243,0.12); }
-.newsletter-btn {
-  padding: 14px 28px;
-  background: var(--paper);
-  color: var(--ink);
-  border: none;
-  border-radius: 100px;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-.newsletter-btn:hover { background: #fff; transform: translateY(-1px); }
-.newsletter-fine {
-  font-size: 12px;
-  color: rgba(250,248,243,0.4);
-  margin-top: 18px;
-  letter-spacing: 0.02em;
-}
+  .subscribe-btn {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 10px 22px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .subscribe-btn:hover {
+    background: var(--accent);
+    transform: translateY(-1px);
+  }
 
-/* ====== FOOTER ====== */
-.footer {
-  padding: 48px 0 32px;
-  background: var(--paper);
-}
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-.footer-brand {
-  font-family: var(--serif);
-  font-size: 14px;
-  color: var(--ink-soft);
-}
-.footer-links {
-  display: flex;
-  gap: 28px;
-  list-style: none;
-  font-size: 12px;
-  color: var(--ink-faint);
-  letter-spacing: 0.02em;
-}
+  main {
+    position: relative;
+    z-index: 5;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
 
-/* ====== RESPONSIVE ====== */
-@media (max-width: 900px) {
-  .container { padding: 0 24px; }
-  .nav-links { display: none; }
-  .hero { padding: 56px 0 72px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-  .hero-image { aspect-ratio: 5 / 4; }
-  .section { padding: 56px 0; }
-  .section-title { font-size: 28px; }
-  .story-grid { grid-template-columns: 1fr; gap: 40px; }
-  .travel-grid { grid-template-columns: 1fr; }
-  .travel-side .story { grid-template-columns: 1fr; }
-  .travel-side .story-image { aspect-ratio: 4/3; }
-  .eat-grid { grid-template-columns: 1fr; }
-  .deal { grid-template-columns: auto 1fr; gap: 16px; }
-  .deal-tag, .deal-arrow { display: none; }
-  .newsletter-form { flex-direction: column; }
-  .newsletter-input, .newsletter-btn { border-radius: 8px; }
-}
+  .hero {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 64px;
+    padding: 80px 0 60px;
+    align-items: end;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .hero-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .hero-meta::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.4;
+  }
+
+  .hero-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(40px, 5.2vw, 68px);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 144;
+    margin-bottom: 28px;
+  }
+  .hero-title em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
+
+  .hero-dek {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 540px;
+    margin-bottom: 32px;
+  }
+
+  .byline {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .byline-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c8956d 0%, #8b5a3c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--paper);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  .hero-image {
+    aspect-ratio: 4/5;
+    background:
+      linear-gradient(135deg, rgba(0,0,0,0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 30% 20%, #d4a574 0%, #8b5a3c 40%, #4a2e1e 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='500'><rect width='100%' height='100%' fill='%238b5a3c'/><circle cx='200' cy='280' r='120' fill='%23d4a574' opacity='0.6'/><circle cx='200' cy='280' r='80' fill='%23e8c896' opacity='0.7'/><ellipse cx='200' cy='260' rx='50' ry='15' fill='%23a8472f' opacity='0.8'/><ellipse cx='180' cy='275' rx='30' ry='8' fill='%23c8794a' opacity='0.7'/><ellipse cx='220' cy='285' rx='35' ry='10' fill='%23a8472f' opacity='0.7'/></svg>");
+    background-size: cover;
+    background-position: center;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+  }
+  .hero-image::after {
+    content: '01 / Faidley\'s, Lexington Market';
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--paper);
+    opacity: 0.85;
+  }
+
+  .section-head {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: end;
+    gap: 32px;
+    padding: 80px 0 40px;
+  }
+  .section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--accent-deep);
+  }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: clamp(40px, 5vw, 56px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .section-link {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+    transition: all 0.3s ease;
+  }
+  .section-link:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .baltimore-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+  .article-card {
+    background: var(--paper);
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+    transition: background 0.4s ease;
+    cursor: pointer;
+    position: relative;
+  }
+  .article-card:hover {
+    background: var(--paper-deep);
+  }
+  .article-card.feature { padding: 36px; }
+
+  .card-image {
+    aspect-ratio: 5/4;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .card-image-1 {
+    background:
+      radial-gradient(circle at 60% 40%, #6b8e4e 0%, #3d5a2c 70%);
+  }
+  .card-image-1::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='400'><rect width='100%' height='100%' fill='%234a6b35'/><rect x='100' y='150' width='300' height='180' fill='%23c4a373'/><rect x='130' y='180' width='240' height='30' fill='%237a3a1f'/><rect x='130' y='220' width='240' height='30' fill='%23a85b3a'/><rect x='130' y='260' width='240' height='30' fill='%237a3a1f'/></svg>");
+    background-size: cover;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+  }
+  .card-image-2 {
+    background:
+      radial-gradient(circle at 40% 60%, #d4a574 0%, #6b3a1f 80%);
+  }
+  .card-image-2::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='400'><rect width='100%' height='100%' fill='%23a85b3a'/><circle cx='250' cy='200' r='100' fill='%23f4d4a8'/><circle cx='250' cy='200' r='75' fill='%23d49858'/><ellipse cx='250' cy='190' rx='40' ry='10' fill='%23704020'/></svg>");
+    background-size: cover;
+    mix-blend-mode: multiply;
+    opacity: 0.85;
+  }
+  .card-image-3 {
+    background:
+      linear-gradient(180deg, #5a8ba8 0%, #2d4a5e 100%);
+  }
+  .card-image-3::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='400'><rect width='100%' height='100%' fill='%23426880'/><path d='M0 280 Q 125 270 250 280 T 500 280 L 500 400 L 0 400 Z' fill='%232d4a5e'/><ellipse cx='250' cy='180' rx='80' ry='15' fill='%23e8d4a8' opacity='0.6'/></svg>");
+    background-size: cover;
+    mix-blend-mode: multiply;
+    opacity: 0.7;
+  }
+
+  .card-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card-kicker::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+  }
+  .card-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+  .article-card.feature .card-title { font-size: 32px; }
+  .card-dek {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin-bottom: 20px;
+    flex: 1;
+  }
+  .card-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .travel-section {
+    padding-bottom: 60px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .travel-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 40px 0;
+  }
+  .travel-feature-img {
+    aspect-ratio: 5/4;
+    background:
+      linear-gradient(120deg, #c89878 0%, #8b6f3f 50%, #5a3e1f 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .travel-feature-img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='400'><rect width='100%' height='100%' fill='%238b6f3f'/><path d='M0 250 L 500 230 L 500 400 L 0 400 Z' fill='%235a3e1f'/><circle cx='400' cy='80' r='40' fill='%23f4e4c8' opacity='0.8'/><path d='M50 250 Q 100 220 150 250 T 250 250 T 350 250 T 450 250' stroke='%23d4a574' stroke-width='3' fill='none'/></svg>");
+    background-size: cover;
+    mix-blend-mode: overlay;
+  }
+
+  .travel-secondary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--rule);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .eat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 60px;
+    padding: 40px 0;
+    align-items: start;
+  }
+  .recipe-card {
+    background: var(--paper-deep);
+    padding: 40px;
+    border: 1px solid var(--rule);
+    position: relative;
+  }
+  .recipe-card::before {
+    content: '✻';
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    font-size: 20px;
+    color: var(--accent);
+  }
+  .recipe-prep {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .deals-section {
+    padding: 80px 0 60px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .deals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-top: 12px;
+  }
+  .deal-card {
+    background: var(--paper);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    position: relative;
+  }
+  .deal-card:hover {
+    background: var(--paper-deep);
+  }
+  .deal-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    align-self: flex-start;
+    padding: 5px 11px;
+    border: 1px solid currentColor;
+  }
+  .deal-tag.flight { color: var(--accent-deep); }
+  .deal-tag.hotel { color: #2d6b4a; }
+  .deal-tag.dining { color: var(--gold); }
+
+  .deal-price {
+    font-family: 'Fraunces', serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .deal-price small {
+    font-size: 14px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--ink-faint);
+    margin-left: 6px;
+  }
+  .deal-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .deal-detail {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    flex: 1;
+  }
+  .deal-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .newsletter {
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+  .newsletter::before, .newsletter::after {
+    content: '✻';
+    position: absolute;
+    color: var(--accent);
+    font-size: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .newsletter::before { left: 12%; }
+  .newsletter::after { right: 12%; }
+
+  .newsletter-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    margin-bottom: 20px;
+  }
+  .newsletter-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(32px, 4.5vw, 56px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    max-width: 720px;
+    margin: 0 auto 24px;
+  }
+  .newsletter-dek {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 480px;
+    margin: 0 auto 40px;
+    line-height: 1.55;
+  }
+
+  .newsletter-form {
+    display: flex;
+    max-width: 480px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 4px;
+  }
+  .newsletter-form input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 12px 0;
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-style: italic;
+    color: var(--ink);
+    outline: none;
+  }
+  .newsletter-form input::placeholder {
+    color: var(--ink-faint);
+  }
+  .newsletter-form button {
+    background: transparent;
+    border: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink);
+    cursor: pointer;
+    padding: 12px 0 12px 24px;
+    transition: color 0.3s ease;
+  }
+  .newsletter-form button:hover { color: var(--accent); }
+
+  .newsletter-stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 56px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .newsletter-stats span strong {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 32px;
+    color: var(--ink);
+    letter-spacing: 0;
+    text-transform: none;
+    margin-bottom: 4px;
+  }
+
+  footer {
+    padding: 60px 40px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 5;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .footer-brand {
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 14px;
+  }
+  .footer-tagline {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .footer-col h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer-col a {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  .footer-col a:hover { color: var(--accent); }
+  .footer-bot {
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  @media (max-width: 920px) {
+    .topbar-inner { padding: 0 24px; }
+    nav.primary { padding: 18px 24px; }
+    nav.primary ul { gap: 24px; font-size: 16px; }
+    main { padding: 0 24px; }
+    .hero { grid-template-columns: 1fr; gap: 36px; padding: 50px 0 40px; }
+    .baltimore-grid { grid-template-columns: 1fr; }
+    .travel-feature, .eat-grid { grid-template-columns: 1fr; gap: 32px; }
+    .travel-secondary, .deals-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .newsletter-stats { gap: 32px; flex-wrap: wrap; }
+    .newsletter::before, .newsletter::after { display: none; }
+    nav.primary ul { display: none; }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  .reveal.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .stagger-1 { transition-delay: 0.05s; }
+  .stagger-2 { transition-delay: 0.15s; }
+  .stagger-3 { transition-delay: 0.25s; }
 </style>
 </head>
 <body>
 
-<nav class="nav">
-  <div class="container nav-inner">
-    <a href="/" class="logo">Where Likoud<span class="logo-italic">-is</span></a>
-    <ul class="nav-links">
-      <li><a href="#baltimore">Baltimore</a></li>
-      <li><a href="#travel">Travel</a></li>
-      <li><a href="#eat">Eat &amp; drink</a></li>
-      <li><a href="#deals">Deals</a></li>
-      <li><a href="#about">About</a></li>
-    </ul>
-    <button class="nav-cta" onclick="document.querySelector('.newsletter').scrollIntoView({behavior:'smooth'})">Subscribe</button>
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><span class="topbar-dot"></span>Issue 14 — Saturday, April 25</span>
+    <span>Baltimore, MD &nbsp;·&nbsp; 67°F &nbsp;·&nbsp; clear</span>
   </div>
-</nav>
+</div>
 
-<header class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <div class="hero-eyebrow">Issue 14 · this week in Baltimore</div>
-        <h1 class="hero-title">The crab cake at Faidley's is still <em>the best thing</em> you can eat for under twenty dollars.</h1>
-        <p class="hero-dek">A Lexington Market institution, a stand-up counter, and a piece of jumbo lump that has not lost a step in eighty years.</p>
-        <div class="hero-byline">
-          <span>By Andrew Likoudis</span>
-          <span class="hero-byline-dot"></span>
-          <span>6 min read</span>
-          <span class="hero-byline-dot"></span>
-          <span>April 25, 2026</span>
-        </div>
-      </div>
-      <div class="hero-image">
-        <div class="hero-image-caption">Lexington Market · 400 W. Lexington St.</div>
-      </div>
-    </div>
-  </div>
+<header class="masthead">
+  <h1 class="wordmark">Where Likoud<span class="is">-is</span></h1>
+  <div class="tagline">A weekly letter from Baltimore</div>
 </header>
 
-<section class="section" id="baltimore">
-  <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">Baltimore <em>—</em></h2>
-      <a href="#" class="section-link">See all stories →</a>
-    </div>
-    <div class="story-grid">
-      <article class="story">
-        <div class="story-image story-img-1"></div>
-        <div class="story-meta">Neighborhood guide</div>
-        <h3 class="story-title">Hampden in five hours</h3>
-        <p class="story-dek">Coffee at Common Ground, vintage on the Avenue, dinner at Clavel — and what to skip on 36th Street.</p>
-        <div class="story-byline">7 min read</div>
-      </article>
-      <article class="story">
-        <div class="story-image story-img-2"></div>
-        <div class="story-meta">Restaurant review</div>
-        <h3 class="story-title">Ekiben's only flaw</h3>
-        <p class="story-dek">It's so good you forget there are other places to eat in Fells Point. A tour through the menu, and what to order first.</p>
-        <div class="story-byline">5 min read</div>
-      </article>
-      <article class="story">
-        <div class="story-image story-img-3"></div>
-        <div class="story-meta">Outdoors</div>
-        <h3 class="story-title">Where to kayak in the harbor</h3>
-        <p class="story-dek">Three launches, one rental shop, and the rule about water taxis no one tells you until it's too late.</p>
-        <div class="story-byline">8 min read</div>
-      </article>
-    </div>
-  </div>
-</section>
+<nav class="primary">
+  <ul>
+    <li><a href="#baltimore">Baltimore</a></li>
+    <li><a href="#travel">Travel</a></li>
+    <li><a href="#eat">Eat &amp; drink</a></li>
+    <li><a href="#deals">Deals</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <button class="subscribe-btn">Subscribe</button>
+</nav>
 
-<section class="section" id="travel">
-  <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">Travel <em>—</em></h2>
-      <a href="#" class="section-link">See all stories →</a>
-    </div>
-    <div class="travel-grid">
-      <article class="story travel-feature">
-        <div class="story-image story-img-5"></div>
-        <div class="story-meta">Feature · Spain</div>
-        <h3 class="story-title">Walking the Camino without the asterisks</h3>
-        <p class="story-dek">It's a long walk, a great one, and you don't have to make it about anything bigger than that. What to pack, where to sleep, and the wine that's cheaper than water.</p>
-        <div class="story-byline">By Andrew Likoudis · 12 min read</div>
-      </article>
-      <div class="travel-side">
-        <article class="story">
-          <div class="story-image story-img-4"></div>
-          <div>
-            <div class="story-meta">Weekend · Maryland</div>
-            <h3 class="story-title">Two days in Emmitsburg</h3>
-            <p class="story-dek">Quiet hills, an old grotto, and a diner that opens at five.</p>
-          </div>
-        </article>
-        <article class="story">
-          <div class="story-image story-img-6"></div>
-          <div>
-            <div class="story-meta">Cities · Greece</div>
-            <h3 class="story-title">Thessaloniki over Athens</h3>
-            <p class="story-dek">Better food, fewer crowds, and the seafront is the city.</p>
-          </div>
-        </article>
+<main>
+
+  <section class="hero">
+    <div class="reveal">
+      <div class="hero-meta">This week's letter — № 014</div>
+      <h2 class="hero-title">The crab cake at <em>Faidley's</em> is still the best thing you can eat for under twenty dollars.</h2>
+      <p class="hero-dek">A Lexington Market institution, a stand-up counter, and a piece of jumbo lump that has not lost a step in eighty years.</p>
+      <div class="byline">
+        <div class="byline-avatar">A</div>
+        <div>Andrew Likoudis &nbsp;·&nbsp; 6 min read &nbsp;·&nbsp; April 25</div>
       </div>
     </div>
-  </div>
-</section>
+    <div class="hero-image reveal stagger-1"></div>
+  </section>
 
-<section class="section" id="eat">
-  <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">Eat &amp; drink <em>—</em></h2>
-      <a href="#" class="section-link">See all stories →</a>
+  <section id="baltimore">
+    <div class="section-head">
+      <div class="section-num">№ 01</div>
+      <h2 class="section-title">Baltimore, this week.</h2>
+      <a class="section-link" href="#">All dispatches →</a>
     </div>
+    <div class="baltimore-grid reveal">
+      <article class="article-card feature">
+        <div class="card-image card-image-1"></div>
+        <div class="card-kicker">Neighborhood guide</div>
+        <h3 class="card-title">Hampden in five hours, with a stop for snowballs.</h3>
+        <p class="card-dek">Common Ground for the espresso, Atomic Books for the staff picks, Avenue vintage for the leather jacket you didn't know you needed, Clavel for the dinner.</p>
+        <div class="card-meta">7 stops · walking tour · 2.4 miles</div>
+      </article>
+      <article class="article-card">
+        <div class="card-image card-image-2"></div>
+        <div class="card-kicker">Restaurant report</div>
+        <h3 class="card-title">Ekiben's only flaw is that it ruins the rest of Fells Point.</h3>
+        <p class="card-dek">The neighborhood bird, the spicy broccoli, and a take on dumplings that should be illegal.</p>
+        <div class="card-meta">$$ · counter · cash &amp; card</div>
+      </article>
+      <article class="article-card">
+        <div class="card-image card-image-3"></div>
+        <div class="card-kicker">Outdoors</div>
+        <h3 class="card-title">Where to put a kayak in the harbor without getting cited.</h3>
+        <p class="card-dek">Three legal launches, one rental shop, and the unspoken rule about water taxis.</p>
+        <div class="card-meta">Locust Point · Canton · Fort McHenry</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="travel" class="travel-section">
+    <div class="section-head">
+      <div class="section-num">№ 02</div>
+      <h2 class="section-title">Travel, slowly.</h2>
+      <a class="section-link" href="#">All routes →</a>
+    </div>
+
+    <div class="travel-feature reveal">
+      <div class="travel-feature-img"></div>
+      <div>
+        <div class="card-kicker">Feature · Northern Spain</div>
+        <h3 class="card-title" style="font-size: 42px; line-height: 1.05; margin-bottom: 20px;">Walking the Camino without the asterisks.</h3>
+        <p class="card-dek" style="font-size: 18px; max-width: 480px;">It's a long walk. A great one. You don't have to make it about anything bigger than that. What to pack, where to sleep, and the wine that's cheaper than water.</p>
+        <div class="card-meta" style="border-top: none; padding-top: 0; margin-top: 24px;">14 days · 320 miles · €40/day</div>
+      </div>
+    </div>
+
+    <div class="travel-secondary">
+      <article class="article-card">
+        <div class="card-kicker">Weekend · Maryland</div>
+        <h3 class="card-title">Two days in Emmitsburg, the quiet half of the state.</h3>
+        <p class="card-dek">An old grotto in the woods, a diner that opens at five, and a covered bridge that hasn't been Instagrammed to death.</p>
+        <div class="card-meta">90 minutes from Baltimore</div>
+      </article>
+      <article class="article-card">
+        <div class="card-kicker">Cities · Greece</div>
+        <h3 class="card-title">Choose Thessaloniki over Athens.</h3>
+        <p class="card-dek">Better food, fewer cruise ships, and a seafront promenade that is, somehow, actually the city.</p>
+        <div class="card-meta">5–7 days · €110/day · airport: SKG</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="eat">
+    <div class="section-head">
+      <div class="section-num">№ 03</div>
+      <h2 class="section-title">Eat &amp; drink.</h2>
+      <a class="section-link" href="#">All recipes →</a>
+    </div>
+
     <div class="eat-grid">
-      <article class="story">
-        <div class="story-image story-img-1"></div>
-        <div class="story-meta">Recipe</div>
-        <h3 class="story-title">A salmon poke bowl for a Tuesday</h3>
-        <p class="story-dek">Yum yum sauce, sriracha after, peanuts last. Ten minutes, one pan, no apologies for the white rice.</p>
-        <div class="story-byline">4 min read</div>
-      </article>
-      <article class="story">
-        <div class="story-image story-img-6"></div>
-        <div class="story-meta">Bars</div>
-        <h3 class="story-title">Five places to drink alone in Fells Point</h3>
-        <p class="story-dek">Where the bartender won't ask, and the jukebox is honest.</p>
-        <div class="story-byline">6 min read</div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section deals-section" id="deals">
-  <div class="container">
-    <div class="deals-header">
-      <div class="deals-title-block">
-        <h2 class="section-title">Deals this week <em>—</em></h2>
-        <p class="deals-sub">Updated Friday. Curated, not sponsored unless noted.</p>
+      <div class="recipe-card reveal">
+        <div class="card-kicker" style="margin-bottom: 18px;">Tuesday recipe</div>
+        <h3 class="card-title" style="font-size: 28px;">A salmon poke bowl that takes ten minutes.</h3>
+        <p class="card-dek">Yum yum sauce first. Sriracha after. Peanuts last. Eat with chopsticks before it cools.</p>
+        <div class="recipe-prep">
+          <span>Serves 1</span>
+          <span>10 min</span>
+          <span>$11</span>
+        </div>
       </div>
-      <a href="#" class="section-link">All deals →</a>
+      <div class="reveal stagger-1">
+        <div class="card-kicker">Bars &amp; cocktails</div>
+        <h3 class="card-title" style="font-size: 36px; line-height: 1.1; margin-bottom: 20px;">Five places to drink alone in Fells Point, without anyone making a thing of it.</h3>
+        <p class="card-dek" style="font-size: 17px;">Where the bartender won't ask, where the jukebox is honest, and where the bourbon list is longer than the menu.</p>
+        <div class="card-meta">Five spots · walkable in an evening · Tuesday best</div>
+      </div>
     </div>
-    <div class="deals-list">
-      <a href="#" class="deal">
-        <div class="deal-num">01</div>
-        <div class="deal-body">
-          <div class="deal-title">Lisbon, May–September · $389 round-trip from JFK</div>
-          <div class="deal-meta">TAP Portugal · midweek departures · book by Sunday</div>
-        </div>
-        <span class="deal-tag tag-flight">Flight</span>
-        <span class="deal-arrow">→</span>
-      </a>
-      <a href="#" class="deal">
-        <div class="deal-num">02</div>
-        <div class="deal-body">
-          <div class="deal-title">Sagamore Pendry, Fells Point · $229/night midweek</div>
-          <div class="deal-meta">Usually $400+ · staycation rate runs through June</div>
-        </div>
-        <span class="deal-tag tag-hotel">Hotel</span>
-        <span class="deal-arrow">→</span>
-      </a>
-      <a href="#" class="deal">
-        <div class="deal-num">03</div>
-        <div class="deal-body">
-          <div class="deal-title">Le Comptoir Baltimore · prix fixe $42 through Mother's Day</div>
-          <div class="deal-meta">Three courses, optional wine pairing for $20 · reservations open</div>
-        </div>
-        <span class="deal-tag tag-dining">Dining</span>
-        <span class="deal-arrow">→</span>
-      </a>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="newsletter" id="newsletter">
-  <div class="newsletter-inner">
-    <div class="newsletter-eyebrow">Friday mornings · free</div>
-    <h2 class="newsletter-title">A weekly letter from <em>Baltimore.</em></h2>
-    <p class="newsletter-dek">One restaurant, one place, one deal worth your time. Nothing else.</p>
-    <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('.newsletter-btn').textContent='Welcome ✓';">
-      <input type="email" class="newsletter-input" placeholder="your@email.com" required>
-      <button type="submit" class="newsletter-btn">Subscribe</button>
+  <section id="deals" class="deals-section">
+    <div class="section-head">
+      <div class="section-num">№ 04</div>
+      <h2 class="section-title">Deals worth a click.</h2>
+      <a class="section-link" href="#">Archive →</a>
+    </div>
+    <p style="font-family: 'Fraunces', serif; font-style: italic; color: var(--ink-soft); font-size: 17px; max-width: 600px; margin-bottom: 8px;">Curated each Friday. Affiliate-disclosed where applicable. Nothing here unless I'd book it myself.</p>
+    <div class="deals-grid reveal">
+      <article class="deal-card">
+        <span class="deal-tag flight">Flight</span>
+        <h3 class="deal-title">Lisbon, May through September</h3>
+        <div class="deal-price">$389<small>/ rt JFK</small></div>
+        <p class="deal-detail">TAP Portugal. Midweek departures. Two checked bags included on the standard fare. Book by Sunday.</p>
+        <div class="deal-meta">Expires Sun · 4 days left</div>
+      </article>
+      <article class="deal-card">
+        <span class="deal-tag hotel">Hotel</span>
+        <h3 class="deal-title">Sagamore Pendry, Fells Point</h3>
+        <div class="deal-price">$229<small>/ night midweek</small></div>
+        <p class="deal-detail">Usually north of $400. The staycation rate runs through June. Pool deck open Memorial Day weekend.</p>
+        <div class="deal-meta">Through June 30</div>
+      </article>
+      <article class="deal-card">
+        <span class="deal-tag dining">Dining</span>
+        <h3 class="deal-title">Le Comptoir, Mt Vernon</h3>
+        <div class="deal-price">$42<small>/ prix fixe</small></div>
+        <p class="deal-detail">Three courses through Mother's Day. The duck confit is on it. Wine pairing for an extra $20 and worth it.</p>
+        <div class="deal-meta">Reservations open · 18 spots/night</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter-eyebrow">— The letter —</div>
+    <h2 class="newsletter-title">One restaurant, one place, one deal worth your time.</h2>
+    <p class="newsletter-dek">Friday mornings. Free. From a guy who actually lives here.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault();">
+      <input type="email" placeholder="your@email.com" />
+      <button type="submit">Subscribe →</button>
     </form>
-    <p class="newsletter-fine">No spam. Unsubscribe anytime.</p>
-  </div>
-</section>
+    <div class="newsletter-stats">
+      <span><strong>1,247</strong>readers</span>
+      <span><strong>14</strong>letters</span>
+      <span><strong>52%</strong>open rate</span>
+    </div>
+  </section>
 
-<footer class="footer" id="about">
-  <div class="container footer-inner">
-    <div class="footer-brand">© 2026 Andrew Likoudis · Baltimore, MD</div>
-    <ul class="footer-links">
-      <li><a href="#">About</a></li>
-      <li><a href="#">Instagram</a></li>
-      <li><a href="#">RSS</a></li>
-      <li><a href="#">Affiliate disclosures</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
+</main>
+
+<footer id="about">
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">Where Likoud<em style="color:var(--accent);">-is</em></div>
+      <p class="footer-tagline">A weekly letter from Baltimore on what's worth eating, where to go next, and the deals that don't waste your time.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Read</h4>
+      <ul>
+        <li><a href="#">Baltimore</a></li>
+        <li><a href="#">Travel</a></li>
+        <li><a href="#">Eat &amp; drink</a></li>
+        <li><a href="#">Deals</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">RSS</a></li>
+        <li><a href="#">Substack</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="#">The writer</a></li>
+        <li><a href="#">Affiliate disclosures</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <span>© 2026 Andrew Likoudis · Baltimore, MD</span>
+    <span>Made on a Tuesday</span>
   </div>
 </footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
 
 </body>
 </html>
