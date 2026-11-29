@@ -12,168 +12,160 @@
 <meta property="og:description" content="Travel, food, and culture by Andrew Likoudis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 /* Where Likoud-is.
-   The name asks a question, so the page answers it first: where he is now, and how to get him somewhere else.
-   Chart paper and ink carry the reading. Red is kept for the pin and for the one action that matters on each screen.
-   The charts are the only pictures that are drawn; everything else is type. */
-:root { --paper: #eef1ec; --card: #fbfcfa; --sea: #dbe5e2; --ink: #15212c; --ink-2: #4b5863; --rule: #c9d2cd; --pin: #c7402a; --pin-deep: #a5321f; --brass: #7d5f1a;
-  --display: "Fraunces", Georgia, serif; --body: "Inter", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace; --wide: 1180px; --gutter: clamp(1.1rem, 4vw, 2.6rem); }
+   A small travel magazine: warm paper, sea blue for the type that matters, a thin gold rule between things.
+   The portrait and the three places do the welcoming; the page keeps its voice down. */
+:root { --paper: #faf8f5; --cream: #f3ede2; --white: #ffffff; --ink: #2b2a28; --ink-2: #5f5a52; --sea: #1d4a6e; --sea-deep: #143651; --gold: #c9a962; --gold-ink: #8a6a25; --rule: rgba(201, 169, 98, .5);
+  --display: "Playfair Display", Georgia, serif; --body: "Source Serif 4", Georgia, serif; --label: "Lato", system-ui, sans-serif; --wide: 1120px; --gutter: clamp(1.15rem, 4vw, 2.5rem); }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .pin::after { animation: none !important; } }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.05rem/1.65 var(--body); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.12rem/1.7 var(--body); }
 img { display: block; max-width: 100%; height: auto; }
-a { color: inherit; text-underline-offset: .18em; }
-h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.04; margin: 0 0 .5em; text-wrap: balance; font-optical-sizing: auto; }
-h1 { font-size: clamp(3rem, 10.5vw, 7rem); letter-spacing: -.02em; }
-h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); letter-spacing: -.01em; }
-h3 { font-size: clamp(1.4rem, 2.8vw, 1.8rem); line-height: 1.14; }
-p { margin: 0 0 1em; max-width: 60ch; text-wrap: pretty; }
+a { color: var(--sea); text-underline-offset: .18em; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; margin: 0 0 .5em; color: var(--sea-deep); text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 7.4vw, 4.4rem); }
+h2 { font-size: clamp(2rem, 5vw, 3rem); }
+h3 { font-size: clamp(1.35rem, 2.6vw, 1.65rem); line-height: 1.2; }
+p { margin: 0 0 1em; max-width: 62ch; text-wrap: pretty; }
 ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .wrap { width: 100%; max-width: var(--wide); margin: 0 auto; padding: 0 var(--gutter); }
-.band { padding: clamp(3.4rem, 9vw, 7rem) 0; border-top: 1px solid var(--rule); }
-.band.card { background: var(--card); }
-.band.ink { background: var(--ink); color: #e9eeea; border-top: 0; }
-.lede { font-size: clamp(1.14rem, 2.1vw, 1.32rem); line-height: 1.55; }
-.muted { color: var(--ink-2); } .ink .muted { color: #a9b6b6; }
-.small { font-size: .93rem; }
-.coords { font: 500 .92rem var(--mono); color: var(--brass); letter-spacing: .01em; }
-.ink .coords { color: #d9b866; }
-.kicker { font-weight: 600; color: #d9b866; margin: 0 0 .7rem; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .7rem 1.3rem; border: 2px solid var(--ink); background: var(--ink); color: #fff; font: 600 1rem var(--body); text-decoration: none; cursor: pointer; border-radius: 3px; }
-.btn:hover { background: #0b141c; }
-.btn.pinbtn { background: var(--pin); border-color: var(--pin); } .btn.pinbtn:hover { background: var(--pin-deep); border-color: var(--pin-deep); }
-.btn.ghost { background: transparent; color: var(--ink); } .btn.ghost:hover { background: rgba(21, 33, 44, .07); }
-.ink .btn.ghost { color: #fff; border-color: #fff; }
+.band { padding: clamp(3.2rem, 8vw, 5.5rem) 0; }
+.band.card { background: var(--white); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.band.ink { background: var(--sea-deep); color: #eef3f7; }
+.band.ink h2, .band.ink h3 { color: #fff; }
+.band.ink a { color: #f0dba6; }
+.lede { font-size: clamp(1.18rem, 2.1vw, 1.32rem); line-height: 1.6; }
+.muted { color: var(--ink-2); } .ink .muted { color: #c2cfda; }
+.small { font-size: .95rem; }
+.coords { font: 700 .74rem var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
+.kicker { font: 700 .76rem var(--label); letter-spacing: .1em; text-transform: uppercase; color: #f0dba6; margin: 0 0 .8rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .75rem 1.5rem; border: 1px solid var(--sea); background: var(--sea); color: #fff; font: 700 .8rem var(--label); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; cursor: pointer; border-radius: 2px; }
+.btn:hover { background: var(--sea-deep); border-color: var(--sea-deep); }
+.btn.pinbtn { background: var(--gold); border-color: var(--gold); color: #2b2412; } .btn.pinbtn:hover { background: #d8bb7a; border-color: #d8bb7a; }
+.btn.ghost { background: transparent; color: var(--sea); } .btn.ghost:hover { background: rgba(29, 74, 110, .07); }
+.ink .btn.ghost { color: #fff; border-color: rgba(255, 255, 255, .7); }
 .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.7rem; }
-:focus-visible { outline: 3px solid var(--pin); outline-offset: 3px; }
-.ink :focus-visible { outline-color: #d9b866; }
-.skip { position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 50; } .skip:focus { top: 1rem; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--sea-deep); color: #fff; padding: .6rem 1rem; z-index: 50; } .skip:focus { top: 1rem; }
+.divider { width: 64px; height: 1px; background: var(--gold); margin: 1.1rem 0 1.4rem; }
+.center .divider { margin-left: auto; margin-right: auto; }
 
 /* masthead */
-.mast-in { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 2rem; padding-top: 1.1rem; padding-bottom: .9rem; border-bottom: 2px solid var(--ink); }
-.brand { text-decoration: none; }
-.brand strong { font: 500 clamp(1.7rem, 5vw, 2.3rem)/1 var(--display); letter-spacing: -.01em; }
-.brand em { font-style: italic; }
-.byline { margin: 0; color: var(--ink-2); font-size: .96rem; }
-.mast nav ul { display: flex; flex-wrap: wrap; gap: 0 1.3rem; align-items: center; }
-.mast nav a { display: inline-block; padding: .65rem 0; font-weight: 500; font-size: .97rem; text-decoration: none; }
-.mast nav a:hover { text-decoration: underline; text-decoration-color: var(--pin); text-decoration-thickness: 2px; }
-.mast-nav { padding-top: .2rem; padding-bottom: .2rem; }
+.mast { text-align: center; border-bottom: 1px solid var(--rule); background: var(--paper); }
+.mast-in { padding-top: 1.7rem; padding-bottom: 1.1rem; }
+.brand { text-decoration: none; color: var(--sea-deep); display: inline-block; }
+.brand strong { font: 500 clamp(2.3rem, 8vw, 3.9rem)/1 var(--display); letter-spacing: -.01em; }
+.brand em { font-style: italic; color: var(--gold-ink); }
+.byline { margin: .6rem auto 0; font: 700 .74rem var(--label); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+.mast-nav { border-top: 1px solid var(--rule); }
+.mast nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.7rem; }
+.mast nav a { display: inline-block; padding: .85rem 0; font: 700 .74rem var(--label); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: var(--ink); }
+.mast nav a:hover { color: var(--sea); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .4em; }
 
-/* the answer */
-.hero { padding: clamp(2.2rem, 6vw, 4.6rem) 0 clamp(3rem, 8vw, 6rem); }
-.hero-in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 6vw, 5rem); align-items: end; }
-.ask { font: italic 400 clamp(1.3rem, 3vw, 1.7rem) var(--display); color: var(--ink-2); margin: 0 0 .4rem; }
-.hero h1 { margin-bottom: .35em; padding-left: .06em; }
-.pin { display: inline-block; width: .34em; height: .34em; border-radius: 50%; background: var(--pin); margin-right: .22em; vertical-align: .16em; position: relative; }
-.pin::after { content: ""; position: absolute; inset: -.16em; border-radius: 50%; border: 2px solid var(--pin); opacity: .5; animation: ping 2.6s ease-out infinite; }
-@keyframes ping { from { transform: scale(.7); opacity: .7; } to { transform: scale(1.9); opacity: 0; } }
-.board { background: var(--card); border: 1px solid var(--rule); border-top: 4px solid var(--ink); }
-.board div { padding: 1rem 1.2rem; border-bottom: 1px solid var(--rule); } .board div:last-child { border-bottom: 0; }
-.board dt { font-size: .9rem; color: var(--ink-2); margin-bottom: .1rem; }
-.board dd { font: 500 1.35rem/1.25 var(--display); }
-.board dd span { display: block; margin-top: .25rem; }
-.board dd a { font: 600 1rem var(--body); display: inline-block; padding: .35rem 0; color: var(--pin-deep); }
-@media (max-width: 820px) { .hero-in { grid-template-columns: 1fr; } }
+/* welcome */
+.hero { padding: clamp(2.4rem, 6vw, 4.5rem) 0 clamp(2.8rem, 7vw, 5rem); background: var(--paper) radial-gradient(circle at 50% 0, rgba(201, 169, 98, .12), transparent 60%); }
+.hero-in { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.8rem, 5vw, 4rem); align-items: center; max-width: 980px; }
+.portrait { margin: 0; }
+.portrait img { width: clamp(170px, 24vw, 260px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 4px solid var(--white); box-shadow: 0 0 0 2px var(--gold), 0 18px 34px -18px rgba(20, 54, 81, .55); }
+.ask { font: italic 400 clamp(1.15rem, 2.6vw, 1.45rem) var(--display); color: var(--gold-ink); margin: 0 0 .35rem; }
+.hero h1 { margin-bottom: .4em; }
+.now { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; margin: 0 0 1.1rem; padding: .4rem .9rem; border: 1px solid var(--rule); background: var(--white); font: 700 .72rem var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+.now b { color: var(--sea-deep); }
+.now i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--gold); display: inline-block; }
+@media (max-width: 760px) { .hero-in { grid-template-columns: 1fr; text-align: center; justify-items: center; } .hero .actions { justify-content: center; } .hero p { margin-left: auto; margin-right: auto; } }
 
 /* section heads */
-.head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 1rem clamp(1.5rem, 5vw, 4rem); align-items: end; margin-bottom: clamp(2rem, 5vw, 3.4rem); }
+.head { max-width: 46rem; margin: 0 0 clamp(2rem, 5vw, 3rem); }
 .head h2 { margin: 0; } .head p:last-child { margin-bottom: 0; }
-@media (max-width: 820px) { .head { grid-template-columns: 1fr; } }
 
 /* home ground */
-.home { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 5vw, 4rem); padding-bottom: clamp(2rem, 5vw, 3.5rem); margin-bottom: clamp(2rem, 5vw, 3.5rem); border-bottom: 1px solid var(--rule); align-items: start; }
-.home h3 { font-size: clamp(2rem, 5vw, 3.2rem); }
-.charts { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
-.chart figure { margin: 0 0 1.2rem; } .chart img { width: 100%; }
-.chart.tall figure { max-width: 430px; }
-@media (max-width: 820px) { .home, .charts { grid-template-columns: 1fr; } }
+.places { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.8rem, 4vw, 3rem); align-items: start; }
+.place figure { position: relative; margin: 0 0 1.2rem; background: var(--cream); border: 1px solid var(--rule); aspect-ratio: 5 / 4; display: grid; place-items: center; }
+.place figure img { position: absolute; inset: .8rem; width: calc(100% - 1.6rem); height: calc(100% - 1.6rem); object-fit: contain; }
+.place figure.word { font: italic 400 clamp(2rem, 4vw, 2.6rem) var(--display); color: var(--sea-deep); text-align: center; line-height: 1.1; }
+.place figure.word small { display: block; font: 700 .7rem var(--label); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); margin-top: .7rem; font-style: normal; }
+.place h3 { margin-bottom: .2rem; }
+.place .coords { margin: 0 0 .6rem; }
+@media (max-width: 860px) { .places { grid-template-columns: 1fr; max-width: 30rem; } }
 
 /* what this covers */
-.beats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3.2rem); border-top: 2px solid var(--ink); }
+.beats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3rem); border-top: 1px solid var(--gold); }
 .beats li { padding: 1.4rem 0 1.3rem; border-bottom: 1px solid var(--rule); }
-.beats h3 { margin-bottom: .3rem; } .beats p { margin: 0; color: var(--ink-2); }
-@media (max-width: 820px) { .beats { grid-template-columns: 1fr; } }
+.beats h3 { margin-bottom: .3rem; } .beats p { margin: 0; color: var(--ink-2); font-size: 1.02rem; }
+@media (max-width: 860px) { .beats { grid-template-columns: 1fr; } }
 
 /* rooms */
-.rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
-.rooms a { display: block; text-decoration: none; }
-.rooms .ph { aspect-ratio: 3 / 2; background: var(--sea); overflow: hidden; } .rooms img { width: 100%; height: 100%; object-fit: cover; }
-.rooms h3 { margin: 1rem 0 .3rem; font-size: 1.4rem; }
-.rooms a:hover h3 { text-decoration: underline; text-decoration-color: var(--pin); text-decoration-thickness: 2px; }
-.rooms p { margin: 0 0 .3rem; color: var(--ink-2); font-size: .97rem; }
+.rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem; }
+.rooms a { display: block; text-decoration: none; color: inherit; }
+.rooms .ph { aspect-ratio: 3 / 2; background: var(--cream); overflow: hidden; } .rooms img { width: 100%; height: 100%; object-fit: cover; }
+.rooms h3 { margin: 1rem 0 .3rem; font-size: 1.35rem; }
+.rooms a:hover h3 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .2em; }
+.rooms p { margin: 0 0 .3rem; color: var(--ink-2); font-size: 1rem; }
 .rooms .rate { color: var(--ink); font-weight: 600; }
-.rooms .go { color: var(--pin-deep); font-weight: 600; margin-top: .5rem; }
-@media (max-width: 820px) { .rooms { grid-template-columns: 1fr; gap: 2.2rem; } }
+.rooms .go { font: 700 .74rem var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--sea); margin-top: .6rem; }
+@media (max-width: 860px) { .rooms { grid-template-columns: 1fr; gap: 2.2rem; max-width: 30rem; } }
 
 /* invite, tips */
-.two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
-.two h2 { font-size: clamp(2.6rem, 7.4vw, 4.8rem); }
-.terms li { padding: .9rem 0; border-bottom: 1px solid #34434f; } .terms li:first-child { border-top: 1px solid #34434f; }
-.terms strong { display: block; font: 500 1.25rem var(--display); }
-@media (max-width: 820px) { .two { grid-template-columns: 1fr; } }
-.form { background: var(--card); border: 1px solid var(--rule); padding: clamp(1.2rem, 3.4vw, 2rem); display: grid; gap: .35rem; color: var(--ink); }
+.two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 4.5rem); align-items: start; }
+.terms li { padding: .95rem 0; border-bottom: 1px solid rgba(255, 255, 255, .2); } .terms li:first-child { border-top: 1px solid rgba(255, 255, 255, .2); }
+.terms strong { display: block; font: 500 1.25rem var(--display); color: #fff; }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
+.form { background: var(--white); border: 1px solid var(--rule); padding: clamp(1.2rem, 3.4vw, 2rem); display: grid; gap: .35rem; color: var(--ink); }
 .band.card .form { background: var(--paper); }
-.form h3 { margin-bottom: .2rem; }
-.form label { font-weight: 600; font-size: .95rem; margin-top: .75rem; }
-.form input, .form select, .form textarea { font: inherit; color: var(--ink); background: #fff; border: 1.5px solid #8e9aa0; border-radius: 3px; padding: .7rem .8rem; width: 100%; min-height: 48px; }
+.form h3 { margin-bottom: .2rem; color: var(--sea-deep); }
+.form label { font: 700 .76rem var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin-top: .8rem; }
+.form input, .form select, .form textarea { font: 400 1.05rem var(--body); color: var(--ink); background: #fff; border: 1px solid #a9a295; border-radius: 2px; padding: .7rem .8rem; width: 100%; min-height: 48px; }
 .form textarea { min-height: 110px; resize: vertical; }
 .form .btn { margin-top: 1.1rem; justify-self: start; }
-.form .note { font-size: .9rem; color: var(--ink-2); margin: .7rem 0 0; }
+.form .note { font-size: .92rem; color: var(--ink-2); margin: .7rem 0 0; }
+.form .note a { color: var(--sea); }
 
 /* about, letter, footer */
-.about { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
-.about figure { margin: 0; max-width: 340px; } .about img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; }
-@media (max-width: 820px) { .about { grid-template-columns: 1fr; } .about figure { max-width: 240px; } }
+.about { max-width: 46rem; }
 .letter { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 1.4rem clamp(1.5rem, 5vw, 4rem); align-items: center; }
-@media (max-width: 820px) { .letter { grid-template-columns: 1fr; } }
-.foot { border-top: 2px solid var(--ink); padding: 1.6rem 0 2rem; font-size: .93rem; color: var(--ink-2); }
+@media (max-width: 860px) { .letter { grid-template-columns: 1fr; } }
+.foot { border-top: 1px solid var(--rule); padding: 1.6rem 0 2rem; font: 400 .9rem var(--label); color: var(--ink-2); }
 .foot-in { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; justify-content: space-between; align-items: center; }
-.foot a { display: inline-block; padding: .45rem 0; }
+.foot a { display: inline-block; padding: .45rem 0; color: var(--ink-2); }
 .foot button { font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; padding: .5rem 0; }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="mast">
-  <div class="wrap">
-    <div class="mast-in">
-      <a class="brand" href="#top"><strong>Where Likoud<em>-is</em></strong></a>
-      <p class="byline">Travel, food, and culture by Andrew Likoudis</p>
-    </div>
-    <nav class="mast-nav" aria-label="Main">
-      <ul>
-        <li><a href="#ground">Home ground</a></li>
-        <li><a href="#stay">Stay in Baltimore</a></li>
-        <li><a href="#invite">Invite me</a></li>
-        <li><a href="#tips">Tell me where to go</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#letter">The letter</a></li>
-      </ul>
-    </nav>
+  <div class="wrap mast-in">
+    <a class="brand" href="#top"><strong>Where Likoud<em>-is</em></strong></a>
+    <p class="byline">Travel, food, and culture by Andrew Likoudis</p>
   </div>
+  <nav class="mast-nav" aria-label="Main">
+    <ul class="wrap">
+      <li><a href="#ground">Home ground</a></li>
+      <li><a href="#stay">Stay in Baltimore</a></li>
+      <li><a href="#invite">Invite me</a></li>
+      <li><a href="#tips">Send a place</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#letter">The letter</a></li>
+    </ul>
+  </nav>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
   <div class="wrap hero-in">
+    <figure class="portrait"><img src="andrew-likoudis.jpg" alt="Andrew Likoudis, smiling, in a tweed jacket in front of bookshelves" width="840" height="840" fetchpriority="high"></figure>
     <div>
       <p class="ask">Where is Likoudis?</p>
-      <h1><span class="pin" aria-hidden="true"></span>At home in Baltimore.</h1>
+      <h1>At home in Baltimore.</h1>
+      <p class="now"><i aria-hidden="true"></i><span>Now in</span><b>Baltimore, Maryland</b></p>
       <p class="lede">I’m Andrew Likoudis. I have hosted travelers in Baltimore since 2017, I grew up in the Finger Lakes of upstate New York, and my family’s roots are on the Greek island of Kefalonia. This is where I write about the places I know and the places I get to.</p>
       <div class="actions">
-        <a class="btn pinbtn" href="#invite">Invite me somewhere</a>
+        <a class="btn" href="#invite">Invite me somewhere</a>
         <a class="btn ghost" href="#tips">Tell me where to go</a>
       </div>
     </div>
-    <dl class="board" aria-label="Whereabouts">
-      <div><dt>Now</dt><dd>Baltimore, Maryland<span class="coords">39.29° N, 76.61° W</span></dd></div>
-      <div><dt>Home ground</dt><dd>Baltimore, the Finger Lakes, Kefalonia</dd></div>
-      <div><dt>Next</dt><dd>Open<span><a href="#invite">Have somewhere in mind?</a></span></dd></div>
-    </dl>
   </div>
 </section>
 
@@ -181,26 +173,23 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
   <div class="wrap">
     <div class="head">
       <h2>Home ground.</h2>
+      <div class="divider"></div>
       <p class="muted">Three places I can speak about without a guidebook. Everything else here is somewhere I went on purpose.</p>
     </div>
-    <div class="home">
-      <div>
+    <div class="places">
+      <div class="place">
+        <figure class="word"><span>Baltimore<small>Maryland</small></span></figure>
         <h3>Baltimore</h3>
         <p class="coords">39.29° N, 76.61° W</p>
+        <p>Home for about ten years. I live on the east side, near Patterson Park, and I have hosted guests here since 2017. If you are coming to the city, <a href="#stay">there is a room for you</a>.</p>
       </div>
-      <div>
-        <p class="lede">Home for about ten years. I live on the east side, near Patterson Park, and I have hosted guests here since 2017.</p>
-        <p class="muted">If you are coming to the city, <a href="#stay">there is a room for you</a>.</p>
-      </div>
-    </div>
-    <div class="charts">
-      <div class="chart">
+      <div class="place">
         <figure><img src="maps/finger-lakes.svg" alt="Chart of the eleven Finger Lakes of New York, with Ithaca, Geneva, Watkins Glen, Auburn, Canandaigua, Penn Yan, and Skaneateles marked" width="652" height="383" loading="lazy"></figure>
         <h3>The Finger Lakes</h3>
         <p class="coords">42.6° N, 76.9° W</p>
         <p>Where I grew up, in upstate New York. Long lakes, vineyards on the slopes above them, and small towns in between.</p>
       </div>
-      <div class="chart tall">
+      <div class="place">
         <figure><img src="maps/ionian.svg" alt="Chart of Kefalonia and Ithaka in the Ionian Sea, with Argostoli, Lixouri, Sami, Fiskardo, Poros, Skala, Vathy, and Stavros marked" width="596" height="600" loading="lazy"></figure>
         <h3>Kefalonia and Ithaka</h3>
         <p class="coords">38.2° N, 20.5° E</p>
@@ -214,6 +203,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
   <div class="wrap">
     <div class="head">
       <h2>What this covers.</h2>
+      <div class="divider"></div>
       <p class="muted">Travel, food, and culture, from someone who has worked in restaurants and hosted guests for years.</p>
     </div>
     <ul class="beats">
@@ -231,6 +221,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
   <div class="wrap">
     <div class="head">
       <h2>Stay with me in Baltimore.</h2>
+      <div class="divider"></div>
       <div>
         <p>Three private rooms on the east side, near Patterson Park and convenient to Johns Hopkins and downtown. I host them through Airbnb.</p>
         <p class="muted small">Ratings are from Airbnb, checked November 23, 2026.</p>
@@ -309,14 +300,12 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 
 <section class="band" id="about">
   <div class="wrap about">
-    <figure><img src="andrew-likoudis.webp" alt="Portrait of Andrew Likoudis" width="880" height="1100" loading="lazy"></figure>
-    <div>
-      <h2>About.</h2>
-      <p class="lede">I’m a writer, editor, and web designer in Baltimore.</p>
-      <p>I started working in restaurants at fourteen and have been hosting guests since 2017, so I tend to notice how a place is run as much as how it looks. I build websites as <a href="https://lickitysplitweb.com" target="_blank" rel="noopener">Lickity Split Web Design</a>.</p>
-      <p>The name is the family name with a question in it. Where Likoud-is tells you where I am, and what I found there.</p>
-      <div class="actions"><a class="btn ghost" href="mailto:arlikoudis@gmail.com">Write to me</a></div>
-    </div>
+    <h2>About.</h2>
+    <div class="divider"></div>
+    <p class="lede">I’m a writer, editor, and web designer in Baltimore.</p>
+    <p>I started working in restaurants at fourteen and have been hosting guests since 2017, so I tend to notice how a place is run as much as how it looks. I build websites as <a href="https://lickitysplitweb.com" target="_blank" rel="noopener">Lickity Split Web Design</a>.</p>
+    <p>The name is the family name with a question in it. Where Likoud-is tells you where I am, and what I found there.</p>
+    <div class="actions"><a class="btn ghost" href="mailto:arlikoudis@gmail.com">Write to me</a></div>
   </div>
 </section>
 
